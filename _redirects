@@ -2,3 +2,13 @@
 /app     /  301!
 /app/    /  301!
 /app/*   /  301!
+
+# TikTok-safe short links for creator bios (campaign ct= Lidia / Bianca).
+/lidia    https://apps.apple.com/app/apple-store/id6798652505?pt=128723173&ct=Lidia&mt=8    302!
+/lidia/   https://apps.apple.com/app/apple-store/id6798652505?pt=128723173&ct=Lidia&mt=8    302!
+/Lidia    https://apps.apple.com/app/apple-store/id6798652505?pt=128723173&ct=Lidia&mt=8    302!
+/Lidia/   https://apps.apple.com/app/apple-store/id6798652505?pt=128723173&ct=Lidia&mt=8    302!
+/bianca   https://apps.apple.com/app/apple-store/id6798652505?pt=128723173&ct=Bianca&mt=8   302!
+/bianca/  https://apps.apple.com/app/apple-store/id6798652505?pt=128723173&ct=Bianca&mt=8   302!
+/Bianca   https://apps.apple.com/app/apple-store/id6798652505?pt=128723173&ct=Bianca&mt=8   302!
+/Bianca/  https://apps.apple.com/app/apple-store/id6798652505?pt=128723173&ct=Bianca&mt=8   302!
